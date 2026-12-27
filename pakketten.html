@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/logo.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -13,14 +13,31 @@
 <body>
     <header>
         <div class="logo">
-            <img src="images/logo.svg">
+            <img class="logoimg" src="images/logo.svg" alt="Logo">
         </div>
         <nav>
             <a href="index.html">Home</a>
             <a href="over.html">Over</a>
             <a class="active">Pakketten</a>
             <a href="contact.html">Contact</a>
-            <a class="button" href="start.html">Start</a>
+            <div class="buttons">
+                <a class="button" href="start.html">Registreren</a>
+                <a class="button" id="inloggen" href="start.html">Inloggen</a>
+            </div>
+        </nav>
+        <label class="hamburgerIcon" for="hamburger">&#9776;</label>
+        <input type="checkbox" id="hamburger">
+        <nav id="mobileNav">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="over.html">Over</a>
+                <a class="active">Pakketten</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="buttons">
+                <a class="button" href="start.html">Registreren</a>
+                <a class="button" id="inloggen" href="start.html">Inloggen</a>
+            </div>
         </nav>
     </header>
     <section class="sectionPakketten">
@@ -31,18 +48,19 @@
                     <h2>Free</h2>
                     <p>Basispakket</p>
                     <p><br></p>
-                    <br><br><br><br>
+                    <p><br></p>
+                    <p><br></p>
+                    <a class="buttonActive">Actief</a>
                 </div>
-                <a class="buttonActive">Actief</a>
             </div>
             <div id="oranje" class="pakket">
                 <div class="info">
                     <h2>Pro</h2>
                     <p><b>+ Krijg uitgebreidere feedback</b></p>
                     <p><b>+ Toegang tot alle oefenreeksen</b></p>
-                    <br><br><br><br>
+                    <p><br></p>
+                    <a class="buttonActive">Aanschaffen</a>
                 </div>
-                <a class="buttonActive">Aanschaffen</a>
             </div>
             <div id="oranje" class="pakket">
                 <div class="info">
@@ -50,9 +68,8 @@
                     <p><b>+ Vraag hulp aan je familieleden </b></p>
                     <p><b>+ Krijg uitgebreidere feedback</b></p>
                     <p><b>+ Toegang tot alle oefenreeksen</b></p>
-                    <br><br>
+                    <a class="buttonActive">Aanschaffen</a>
                 </div>
-                <a class="buttonActive">Aanschaffen</a>
             </div>
         </div>
     </section>

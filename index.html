@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/logo.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -13,20 +13,97 @@
 <body>
     <header>
         <div class="logo">
-            <img src="images/logo.svg">
+            <img class="logoimg" src="images/logo.svg" alt="Logo">
         </div>
         <nav>
             <a class="active">Home</a>
             <a href="over.html">Over</a>
             <a href="pakketten.html">Pakketten</a>
             <a href="contact.html">Contact</a>
-            <a class="button" href="start.html">Start</a>
+            <div class="buttons">
+                <a class="button" href="start.html">Registreren</a>
+                <a class="button" id="inloggen" href="start.html">Inloggen</a>
+            </div>
+        </nav>
+        <label class="hamburgerIcon" for="hamburger">&#9776;</label>
+        <input type="checkbox" id="hamburger">
+        <nav id="mobileNav">
+            <div class="links">
+                <a class="active">Home</a>
+                <a href="over.html">Over</a>
+                <a href="pakketten.html">Pakketten</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="buttons">
+                <a class="button" href="start.html">Registreren</a>
+                <a class="button" id="inloggen" href="start.html">Inloggen</a>
+            </div>
         </nav>
     </header>
     <section class="welkom">
-        <img class="logoletters" src="images/logoletters.svg">
-        <div class="introzin">Maak kennis met de hele ICT-wereld in simpele stappen.</div>
-        <a href="over.html" class="button">Maak kennis!</a>
+        <div class="smartphone">
+            <img src="images/smartphone-demo.svg" alt="Smartphone demo">
+        </div>
+        <div class="intro">
+            <h4>WELKOM BIJ</h4>
+            <img class="logoletters" src="images/logo-letters.svg" alt="DigiWijs">
+            <div class="introzin">Leer de hele ICT-wereld kennen in simpele stappen.</div>
+            <a href="over.html" class="button">Maak kennis!</a>
+        </div>
     </section>
+    <section id="section" class="leerEfficient">
+        <div class="info">
+        <h2>Leer efficiënter</h2>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Leer door het maken van interactieve oefeningen</div>
+            </div>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Werk op je eigen tempo, zonder druk</div>
+            </div>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Krijg overal feedback als iets niet duidelijk is</div>
+            </div>
+        </div>
+        <div class="oefeningDemo">
+            <img src="images/oefening-demo.svg">
+        </div>
+    </section>
+    <section id="section" class="dashboardInfo">
+        <div class="oefeningDashboardDemo">
+            <img src="images/oefeningDashboard.svg">
+        </div>
+        <div class="info">
+            <h2>Houd je vooruitgang bij</h2>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Bekijk je gemaakte oefeningen op het dashboard</div>
+            </div>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Houd bij welke dagen je oefende</div>
+            </div>
+            <div class="item">
+                <img src="images/check-knop.svg">
+                <div class="text">Vergeet nooit waar je gebleven was</div>
+            </div>
+        </div>
+    </section>
+    <section class="actie">
+        <h2>Probeer het nu!</h2>
+        <a href="start.html" class="button">Start</a>
+    </section>
+    <footer>
+        <div class="logoletters"><img src="images/logo-letters.svg"></div>
+        <div class="links">
+            <a href="">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="">Algemene voorwaarden</a>
+            <a href="">Privacy</a>
+        </div>
+        <p>2027 - Tijs van Bavel 1XD</p>
+    </footer>
 </body>
 </html>
