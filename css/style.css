@@ -257,6 +257,7 @@ section.overDigiWijs .inhoud .info .kaartje{
     border-radius: 20px;
     text-align: left;
     transition: all 0.3s ease;
+    width: 100%;
 }
 
 section.overDigiWijs .inhoud .info .kaartje:hover{
@@ -295,6 +296,7 @@ section.jijBeslist .inhoud .icons{
     margin-top: 50px;
     display: flex;
     justify-content: space-around;
+    padding-bottom: 20px;
 }
 
 section.jijBeslist .inhoud .info{
@@ -311,6 +313,7 @@ section.jijBeslist .inhoud .info .kaartje{
     padding: 25px;
     border-radius: 20px;
     transition: all 0.3s ease;
+    width: 100%;
 }
 
 section.jijBeslist .inhoud .info .kaartje:hover{
@@ -329,6 +332,7 @@ section.jijBeslist .inhoud .info .kaartje p{
 section.sectionPakketten{
     height: auto;
     text-align: center;
+    margin-bottom: 40px;
 }
 
 section.sectionPakketten h1{
@@ -338,7 +342,7 @@ section.sectionPakketten h1{
 section.sectionPakketten .pakketten{
     margin: 20px;
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     height: max-content;
 }
 
@@ -372,22 +376,36 @@ section.sectionPakketten .pakketten .pakket p{
     font-size: 1.2em;
 }
 
-section.sectionPakketten .pakketten .pakket .info .buttonActive{
+section.sectionPakketten .knoppen{
+    display: flex;
+    justify-content: space-around;
+}
+
+section.sectionPakketten .knoppen a{
     position: sticky;
     font-size: 20px;
     text-align: center;
     padding: 15px 30px;
     border-radius: 20px;
+    text-decoration: none;
     width: 100px;
+    transition: all 0.3s ease;
 }
 
-section.sectionPakketten .pakketten #blauw .info .buttonActive{
+section.sectionPakketten .knoppen .buttonActive{
+    color: #003662;
     border: 3px solid #003662;
 }
 
-section.sectionPakketten .pakketten #oranje .info .buttonActive{
+section.sectionPakketten .knoppen .button{
     color: white;
     background-color: #F39200;
+    border: 3px solid #F39200;
+}
+
+section.sectionPakketten .knoppen .button:hover{
+    color: #F39200;
+    background-color: transparent;
 }
 
 section.actie{
@@ -401,7 +419,7 @@ section.actie{
 
 section.actie h2{
     font-size: 35px;
-    color: #003662;
+    color: #ffffff;
 }
 
 section.actie .button{
@@ -549,6 +567,10 @@ footer p{
         grid-template-rows: 3;
     }
 
+    section.overDigiWijs .inhoud .info .kaartje{
+        width: auto;
+    }
+
     section.jijBeslist .inhoud{
         flex-direction: row;
     }
@@ -563,6 +585,29 @@ footer p{
     section.jijBeslist .inhoud .info{
         display: grid;
         grid-template-rows: 3;
+    }
+
+    section.jijBeslist .inhoud .info .kaartje{
+        width: auto;
+    }
+
+    section.sectionPakketten .inhoud {
+        display: grid;
+        grid-template-columns: 70% 30%;
+    }
+
+    section.sectionPakketten .pakketten {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    section.sectionPakketten .pakketten .pakket {
+        width: auto;
+    }
+
+    section.sectionPakketten .knoppen{
+        flex-direction: column;
     }
 }
 
@@ -592,6 +637,11 @@ footer p{
         padding-top: 0px;
     }
 
+    section.welkom .intro{
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
     section.welkom .intro, section.welkom .intro .introzin{
         text-align: center;
         justify-content: center;
@@ -606,6 +656,15 @@ footer p{
     .oefeningDemo, .oefeningDashboardDemo {
         display: none;
     }
+
+    section.sectionPakketten .knoppen {
+        display: none;
+    }
+
+    section.sectionPakketten .pakketten .pakket {
+        width: 100%;
+    }
+
 
     footer{
         margin-left: 25px;
