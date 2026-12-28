@@ -355,7 +355,12 @@ section.sectionPakketten .pakketten .pakket{
 }
 
 #blauw{
-    background-color: rgba(30, 113, 184, 0.25);
+    background-color: rgba(184, 222, 255, 1);
+    color: #003662;
+}
+
+#blauw h2{
+    color: #1E71B8;
 }
 
 #oranje{
@@ -393,8 +398,8 @@ section.sectionPakketten .knoppen a{
 }
 
 section.sectionPakketten .knoppen .buttonActive{
-    color: #003662;
-    border: 3px solid #003662;
+    color: #1E71B8;
+    border: 3px solid #1E71B8;
 }
 
 section.sectionPakketten .knoppen .button{
