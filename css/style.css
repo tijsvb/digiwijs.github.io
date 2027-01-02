@@ -1,701 +1,697 @@
-body {
-  background-color: #fff8ed;
-  font-family: "Gabarito", sans-serif;
-  cursor: default;
-  margin: 0;
-}
-
-header {
-  display: flex;
-  padding: 20px;
-  justify-content: space-between;
-}
-
-.logo {
-  float: left;
-  display: flex;
-  align-items: center;
-  padding: 25px;
-}
-
-.logo img {
-  max-height: 100px;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  margin-right: 20px;
-  margin-top: 70px;
-}
-
-nav a {
-  padding: 20px;
-  padding-top: 0px;
-  position: relative;
-  font-size: 19px;
-  font-weight: 200;
-  text-decoration: none;
-  color: #003662;
-  transition: all 0.3s ease;
-}
-
-nav a:hover {
-  color: #1e71b8;
-}
-
-nav a.active {
-  top: 0px;
-  text-decoration: underline;
-  font-weight: 800;
-}
-
-nav a.active:hover {
-  color: #003662;
-}
-
-.buttons a.button {
-  margin: 10px;
-  padding: 10px 20px;
-  position: relative;
-  font-size: 18px;
-  font-weight: 200;
-  text-decoration: none;
-  color: #003662;
-  transition: all 0.3s ease;
-  color: white;
-  border-radius: 15px;
-  padding: 15px 22px;
-  font-weight: 600;
-  background-color: #f39200;
-  border: 3px solid #f39200;
-}
-
-.buttons a.button:hover {
-  color: #f39200;
-  background-color: transparent;
-  border: 3px solid #f39200;
-}
-
-.buttons #inloggen {
-  color: #1e71b8;
-  background-color: transparent;
-  border: 3px solid #1e71b8;
-}
-
-.buttons #inloggen-mobile {
-  color: #1e71b8;
-  background-color: transparent;
-  border: 3px solid #1e71b8;
-}
-
-.buttons #inloggen:hover {
-  color: #ffffff;
-  background-color: #1e71b8;
-  border: 3px solid #1e71b8;
-}
-
-.buttons #inloggen-mobile:hover {
-  color: #ffffff;
-  background-color: #1e71b8;
-  border: 3px solid #1e71b8;
-}
-
-#hamburger,
-.hamburgerIcon,
-#mobileNav {
-  display: none;
-}
-
-section.welkom {
-  margin-top: 10px;
-  margin-bottom: 60px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-}
-
-section.welkom .intro {
-  display: flex;
-  padding: 60px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: start;
-}
-
-section.welkom .intro h4 {
-  color: #1e71b8;
-  opacity: 0.7;
-}
-
-section.welkom .intro img.logoletters {
-  height: 50px;
-}
-
-section.welkom .intro .introzin {
-  padding-top: 20px;
-  font-size: 22px;
-  text-align: left;
-  color: #003662;
-  font-weight: 500;
-}
-
-section.welkom .intro a.button {
-  font-size: 20px;
-  margin-top: 30px;
-  background-color: #003662;
-  border-radius: 15px;
-  text-decoration: none;
-  color: white;
-  padding: 20px 35px;
-  transition: all 0.3s ease;
-  position: relative;
-}
-
-section.welkom .intro a.button:hover {
-  background-color: #1e71b8;
-}
-
-section#leerEfficient {
-  background-color: #003662;
-  padding: 40px;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-}
-
-section#leerEfficient h2 {
-  color: #f39200;
-  font-size: 35px;
-}
-
-section#leerEfficient .info {
-  gap: 20px;
-  display: flex;
-  flex-direction: column;
-}
-
-section#leerEfficient .info .item {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-section#leerEfficient .info .item .text {
-  color: white;
-  padding: 10px;
-  font-size: 20px;
-}
-
-section#leerEfficient .oefeningDemo img {
-  width: 450px;
-}
-
-section#dashboardInfo {
-  background-color: #003662;
-  padding: 40px;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-}
-
-section#dashboardInfo .oefeningDashboardDemo {
-  background-color: #003662;
-}
-
-section#dashboardInfo .oefeningDemo img {
-  width: 450px;
-}
-
-section#dashboardInfo .info h2 {
-  color: #f39200;
-  font-size: 35px;
-}
-
-section#dashboardInfo .info {
-  gap: 20px;
-  display: flex;
-  flex-direction: column;
-}
-
-section#dashboardInfo .info .item {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-section#dashboardInfo .info .item .text {
-  color: white;
-  padding: 10px;
-  font-size: 20px;
-}
-
-section.overDigiWijs {
-  height: auto;
-  text-align: center;
-}
-
-section.overDigiWijs h1 {
-  color: #f39200;
-}
-
-section.overDigiWijs .inhoud {
-  margin-top: 50px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-}
-
-section.overDigiWijs .inhoud .icons {
-  display: flex;
-  justify-content: space-around;
-  padding-bottom: 20px;
-}
-
-section.overDigiWijs .inhoud .info {
-  display: flex;
-  justify-content: space-around;
-  padding-left: 20px;
-  padding-right: 20px;
-}
-
-section.overDigiWijs .inhoud .info .kaartje {
-  margin: 20px;
-  padding: 25px;
-  background-color: #ffe7c2;
-  border-radius: 20px;
-  text-align: left;
-  transition: all 0.3s ease;
-  width: 100%;
-}
-
-section.overDigiWijs .inhoud .info .kaartje:hover {
-  transform: translateY(-20px);
-  position: relative;
-}
-
-section.overDigiWijs .inhoud .info .kaartje h2 {
-  color: #f39200;
-}
-
-section.overDigiWijs .inhoud .info .kaartje p {
-  color: #003662;
-}
-
-section.jijBeslist {
-  margin-top: 50px;
-  height: auto;
-  text-align: center;
-  margin-bottom: 50px;
-}
-
-section.jijBeslist h1 {
-  color: #1e71b8;
-}
-
-section.jijBeslist .inhoud {
-  margin-top: 50px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-}
-
-section.jijBeslist .inhoud .icons {
-  margin-top: 50px;
-  display: flex;
-  justify-content: space-around;
-  padding-bottom: 20px;
-}
-
-section.jijBeslist .inhoud .info {
-  display: flex;
-  justify-content: space-around;
-  padding-left: 20px;
-  padding-right: 20px;
-}
-
-section.jijBeslist .inhoud .info .kaartje {
-  background-color: rgba(184, 222, 255, 1);
-  text-align: left;
-  margin: 20px;
-  padding: 25px;
-  border-radius: 20px;
-  transition: all 0.3s ease;
-  width: 100%;
-}
-
-section.jijBeslist .inhoud .info .kaartje:hover {
-  position: relative;
-  transform: translateY(-20px);
-}
-
-section.jijBeslist .inhoud .info .kaartje h2 {
-  color: #1e71b8;
-}
-
-section.jijBeslist .inhoud .info .kaartje p {
-  color: #003662;
-}
-
-section.sectionPakketten {
-  height: auto;
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-section.sectionPakketten h1 {
-  color: #003662;
-}
-
-section.sectionPakketten .pakketten {
-  margin: 20px;
-  display: flex;
-  justify-content: space-around;
-  height: max-content;
-}
-
-.pakket-blauw {
-  width: 25%;
-  padding: 25px;
-  margin: 25px;
-  color: #003662;
-  border-radius: 20px;
-  background-color: rgba(184, 222, 255, 1);
-}
-
-.pakket-blauw h2 {
-  text-align: left;
-  font-size: 2em;
-  color: #1e71b8;
-}
-
-.pakket-blauw p {
-  text-align: left;
-  font-size: 1.2em;
-}
-
-.pakket-oranje {
-  width: 25%;
-  padding: 25px;
-  margin: 25px;
-  color: #003662;
-  border-radius: 20px;
-  background-color: #ffe7c2;
-}
-
-.pakket-oranje h2 {
-  text-align: left;
-  font-size: 2em;
-  color: #f39200;
-}
-
-.pakket-oranje p {
-  text-align: left;
-  font-size: 1.2em;
-}
-
-section.sectionPakketten .knoppen {
-  display: flex;
-  justify-content: space-around;
-}
-
-section.sectionPakketten .knoppen a {
-  position: sticky;
-  font-size: 20px;
-  text-align: center;
-  padding: 15px 30px;
-  border-radius: 20px;
-  text-decoration: none;
-  width: 100px;
-  transition: all 0.3s ease;
-}
-
-section.sectionPakketten .knoppen .buttonActive {
-  color: #1e71b8;
-  border: 3px solid #1e71b8;
-}
-
-section.sectionPakketten .knoppen .button {
-  color: white;
-  background-color: #f39200;
-  border: 3px solid #f39200;
-}
-
-section.sectionPakketten .knoppen .button:hover {
-  color: #f39200;
-  background-color: transparent;
-}
-
-section.actie {
-  background-color: #f39200;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-section.actie h2 {
-  font-size: 35px;
-  color: #ffffff;
-}
-
-section.actie .button {
-  text-align: center;
-  color: white;
-  font-size: 25px;
-  padding: 15px;
-  width: 250px;
-  border: 3px solid #003662;
-  border-radius: 15px;
-  background-color: #003662;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-section.actie .button:hover {
-  color: #003662;
-  background-color: transparent;
-}
-
-footer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
-  padding: 20px;
-  justify-content: center;
-}
-
-footer .logoletters img {
-  width: 150px;
-  margin-top: 40px;
-}
-
-footer .links {
-  display: flex;
-  justify-content: center;
-  gap: 50px;
-  width: 100%;
-}
-
-footer .links a {
-  text-decoration: none;
-  color: #003662;
-  font-size: 20px;
-  transition: all 0.3s ease;
-}
-
-footer .links a:hover {
-  color: #1e71b8;
-}
-
-footer p {
-  color: #003662;
-  opacity: 0.6;
-}
-
-@media (max-width: 1000px) {
-  nav {
-    display: none;
-  }
-
-  .hamburgerIcon {
-    display: flex;
-    color: #003662;
-    margin: 50px;
-    transition: all 0.3s ease;
-    font-size: 40px;
-  }
-
-  .hamburgerIcon:hover {
-    cursor: pointer;
-    color: #1e71b8;
-  }
-
-  #mobileNav {
-    background-color: #fff8ed;
-    border-bottom: 3px solid #003662;
-    padding: 20px;
-    position: absolute;
-    top: 180px;
-    width: 100%;
-    right: 0px;
+body{
+    background-color: #FFF8ED;
+    font-family: "Gabarito", sans-serif;
+    cursor: default;
     margin: 0;
-    height: auto;
-    display: none;
-    flex-direction: column;
+}
+
+header{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.logo{
+    float: left;
+    display: flex;
     align-items: center;
-    justify-content: flex-start;
-  }
+    padding: 25px;
+}
 
-  #mobileNav .links {
-    display: flex;
-  }
+.logo img{
+    max-height: 100px;
+}
 
-  #mobileNav .buttons {
+
+nav{
     display: flex;
+    justify-content: space-between;
+    margin-right: 20px;
+    margin-top: 70px;
+}
+
+
+nav a{
+    padding: 20px;
+    padding-top: 0px;
+    position: relative;
+    font-size: 19px;
+    font-weight: 200;
+    text-decoration: none;
+    color: #003662;
+    transition: all 0.3s ease;
+}
+
+nav a:hover{
+    color: #1E71B8;
+}
+
+nav a.active{
+    top: 0px;
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+nav a.active:hover{
+    color: #003662;
+}
+
+.buttons a.button{
+    margin: 10px;
+    padding: 10px 20px;
+    position: relative;
+    font-size: 18px;
+    font-weight: 200;
+    text-decoration: none;
+    color: #003662;
+    transition: all 0.3s ease;
+    color: white;
+    border-radius: 15px;
+    padding: 15px 22px;
+    font-weight: 600;
+    background-color: #F39200;
+    border: 3px solid #F39200;
+}
+
+.buttons a.button:hover{
+    color: #F39200;
+    background-color: transparent;
+    border: 3px solid #F39200;
+}
+
+.buttons #inloggen{
+    color: #1E71B8;
+    background-color: transparent;
+    border: 3px solid #1E71B8;
+}
+
+.buttons #inloggen-mobile{
+    color: #1E71B8;
+    background-color: transparent;
+    border: 3px solid #1E71B8;
+}
+
+.buttons #inloggen:hover{
+    color: #ffffff;
+    background-color: #1E71B8;
+    border: 3px solid #1E71B8;
+}
+
+.buttons #inloggen-mobile:hover{
+    color: #ffffff;
+    background-color: #1E71B8;
+    border: 3px solid #1E71B8;
+}
+
+#hamburger, .hamburgerIcon, #mobileNav{
+    display: none;
+}
+
+section.welkom{
+    margin-top: 10px;
+    margin-bottom: 60px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+
+section.welkom .intro{
+    display: flex;
+    padding: 60px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content:start;
+}
+
+section.welkom .intro h4{
+    color: #1E71B8;
+    opacity: 0.7;
+}
+
+section.welkom .intro img.logoletters{
+    height: 50px;
+}
+
+section.welkom .intro .introzin{
+    padding-top: 20px;
+    font-size: 22px;
+    text-align: left;
+    color: #003662;
+    font-weight: 500;
+}
+
+section.welkom .intro a.button{
+    font-size: 20px;
+    margin-top: 30px;
+    background-color: #003662;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    padding: 20px 35px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+section.welkom .intro a.button:hover{
+    background-color: #1E71B8;
+}
+
+section#leerEfficient{
+    background-color: #003662;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+section#leerEfficient h2{
+    color:#F39200;
+    font-size: 35px;
+}
+
+section#leerEfficient .info{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+section#leerEfficient .info .item{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+section#leerEfficient .info .item .text{
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+
+section#leerEfficient .oefeningDemo img{
+    width: 450px;
+}
+
+section#dashboardInfo{
+    background-color: #003662;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+section#dashboardInfo .oefeningDashboardDemo{
+    background-color: #003662;
+}
+
+section#dashboardInfo .oefeningDemo img{
+    width: 450px;
+}
+
+section#dashboardInfo .info h2{
+    color:#F39200;
+    font-size: 35px;
+}
+
+section#dashboardInfo .info{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+section#dashboardInfo .info .item{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+section#dashboardInfo .info .item .text{
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+
+section.overDigiWijs{
+    height: auto;
+    text-align: center;
+}
+
+section.overDigiWijs h1{
+    color: #F39200;
+}
+
+
+section.overDigiWijs .inhoud{
+    margin-top: 50px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+section.overDigiWijs .inhoud .icons{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+
+section.overDigiWijs .inhoud .info{
+    display: flex;
+    justify-content: space-around;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+section.overDigiWijs .inhoud .info .kaartje{
+    margin: 20px;
+    padding: 25px;
+    background-color: #FFE7C2;
+    border-radius: 20px;
+    text-align: left;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+section.overDigiWijs .inhoud .info .kaartje:hover{
+    transform: translateY(-20px);
+    position: relative;
+}
+
+section.overDigiWijs .inhoud .info .kaartje h2{
+    color:#F39200;
+}
+
+section.overDigiWijs .inhoud .info .kaartje p{
+    color:#003662;
+}
+
+section.jijBeslist{
+    margin-top: 50px;
+    height: auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+section.jijBeslist h1{
+    color: #1E71B8;
+}
+
+section.jijBeslist .inhoud{
+    margin-top: 50px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+section.jijBeslist .inhoud .icons{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+
+section.jijBeslist .inhoud .info{
+    display: flex;
+    justify-content: space-around;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+section.jijBeslist .inhoud .info .kaartje{
+    background-color: rgba(184, 222, 255, 1);
+    text-align: left;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+section.jijBeslist .inhoud .info .kaartje:hover{
+    position: relative;
+    transform: translateY(-20px);
+}
+
+section.jijBeslist .inhoud .info .kaartje h2{
+    color: #1E71B8;
+}
+
+section.jijBeslist .inhoud .info .kaartje p{
+    color: #003662;
+}
+
+section.sectionPakketten{
+    height: auto;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+section.sectionPakketten h1{
+    color: #003662;
+}
+
+section.sectionPakketten .pakketten{
     margin: 20px;
     display: flex;
-    flex-direction: row;
-  }
-
-  #hamburger:checked ~ #mobileNav {
-    display: flex;
-    z-index: 1;
-  }
-
-  #mobileNav a {
-    margin-left: 40px;
-    padding: 20px;
-  }
-
-  .welkom {
-    margin: 40px;
-  }
-
-  .welkom .smartphone img {
-    width: 200px;
-  }
-
-  .oefeningDemo,
-  .oefeningDashboardDemo {
-    display: none;
-  }
-
-  section.leerEfficient,
-  section.dashboardInfo {
-    justify-content: flex-start;
-  }
-
-  section.overDigiWijs {
-    flex-direction: column;
-  }
-
-  section.overDigiWijs .inhoud {
-    flex-direction: row;
-  }
-
-  section.overDigiWijs .inhoud .icons {
-    align-items: center;
-    display: grid;
-  }
-
-  section.overDigiWijs .inhoud .info {
-    display: grid;
-  }
-
-  section.overDigiWijs .inhoud .info .kaartje {
-    width: auto;
-  }
-
-  section.jijBeslist .inhoud {
-    flex-direction: row;
-  }
-
-  section.jijBeslist .inhoud .icons {
-    align-items: center;
-    justify-content: space-between;
-    display: grid;
-  }
-
-  section.jijBeslist .inhoud .info {
-    display: grid;
-  }
-
-  section.jijBeslist .inhoud .info .kaartje {
-    width: auto;
-  }
-
-  section.sectionPakketten .inhoud {
-    display: grid;
-    grid-template-columns: 70% 30%;
-  }
-
-  section.sectionPakketten .pakketten {
-    display: flex;
-    flex-direction: column;
     justify-content: space-around;
-  }
-
-  section.sectionPakketten .pakketten .pakket-blauw,
-  section.sectionPakketten .pakketten .pakket-oranje {
-    width: auto;
-  }
-
-  section.sectionPakketten .knoppen {
-    flex-direction: column;
-  }
+    height: max-content;
 }
 
-@media (max-width: 600px) {
-  #mobileNav {
-    flex-direction: row;
-    justify-content: space-around;
-  }
+.pakket-blauw{
+    width: 25%;
+    padding: 25px;
+    margin: 25px;
+    color: #003662;
+    border-radius: 20px;
+    background-color: rgba(184, 222, 255, 1);
+}
 
-  #mobileNav .links,
-  #mobileNav .buttons {
-    flex-direction: column;
-    justify-content: flex-start;
-  }
-
-  .welkom {
-    align-items: center;
-    flex-direction: column-reverse;
-  }
-
-  .welkom .smartphone {
-    text-align: center;
-    width: 100%;
-  }
-
-  section.welkom {
-    margin-top: 0;
-    padding-top: 0px;
-  }
-
-  section.welkom .intro {
-    justify-content: flex-start;
-    align-items: flex-start;
-  }
-
-  section.welkom .intro,
-  section.welkom .intro .introzin {
-    text-align: center;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .leerEfficient {
-    gap: 30px;
-    flex-direction: column;
-  }
-
-  .oefeningDemo,
-  .oefeningDashboardDemo {
-    display: none;
-  }
-
-  section.sectionPakketten .knoppen {
-    display: none;
-  }
-
-  section.sectionPakketten .pakketten .pakket-blauw,
-  section.sectionPakketten .pakketten .pakket-oranje {
-    width: 100%;
-  }
-
-  footer {
-    margin-left: 25px;
-    align-items: flex-start;
-    justify-content: flex-start;
+.pakket-blauw h2{
     text-align: left;
-  }
+    font-size: 2em;
+    color: #1E71B8;
+}
 
-  footer .links {
+.pakket-blauw p{
+    text-align: left;
+    font-size: 1.2em;
+}
+
+.pakket-oranje{
+    width: 25%;
+    padding: 25px;
+    margin: 25px;
+    color: #003662;
+    border-radius: 20px;
+    background-color: #FFE7C2;
+}
+
+.pakket-oranje h2{
+    text-align: left;
+    font-size: 2em;
+    color: #F39200;
+}
+
+.pakket-oranje p{
+    text-align: left;
+    font-size: 1.2em;
+}
+
+section.sectionPakketten .knoppen{
+    display: flex;
+    justify-content: space-around;
+}
+
+section.sectionPakketten .knoppen a{
+    position: sticky;
+    font-size: 20px;
+    text-align: center;
+    padding: 15px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    width: 100px;
+    transition: all 0.3s ease;
+}
+
+section.sectionPakketten .knoppen .buttonActive{
+    color: #1E71B8;
+    border: 3px solid #1E71B8;
+}
+
+section.sectionPakketten .knoppen .button{
+    color: white;
+    background-color: #F39200;
+    border: 3px solid #F39200;
+}
+
+section.sectionPakketten .knoppen .button:hover{
+    color: #F39200;
+    background-color: transparent;
+}
+
+section.actie{
+    background-color: #F39200;
+    padding: 40px;
+    display: flex;
     flex-direction: column;
-  }
+    align-items: center;
+    text-align: center;
+}
+
+section.actie h2{
+    font-size: 35px;
+    color: #ffffff;
+}
+
+section.actie .button{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    padding: 15px;
+    width: 250px;
+    border: 3px solid #003662;
+    border-radius: 15px;
+    background-color: #003662;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+section.actie .button:hover{
+    color: #003662;
+    background-color: transparent;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    justify-content: center;
+}
+
+footer .logoletters img{
+    width: 150px;
+    margin-top: 40px;
+}
+
+footer .links{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+}
+
+footer .links a{
+    text-decoration: none;
+    color: #003662;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+footer .links a:hover{
+    color: #1E71B8;
+}
+
+footer p{
+    color: #003662;
+    opacity: 0.6;
+}
+
+@media (max-width: 1000px){
+    nav{
+        display: none;
+    }
+
+    .hamburgerIcon{
+        display: flex;
+        color: #003662;
+        margin: 50px;
+        transition: all 0.3s ease;
+        font-size: 40px;
+    }
+
+    .hamburgerIcon:hover{
+        cursor: pointer;
+        color: #1E71B8;
+    }
+
+    #mobileNav{
+        background-color: #FFF8ED;
+        border-bottom: 3px solid #003662;
+        padding: 20px;
+        position: absolute;
+        top: 180px;
+        width: 100%;
+        right: 0px;
+        margin: 0;
+        height: auto;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    #mobileNav .links{
+        display: flex;
+    }
+
+    #mobileNav .buttons{
+        display: flex;
+        margin: 20px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    #hamburger:checked ~ #mobileNav{
+        display: flex;
+        z-index: 1;
+    }
+
+    #mobileNav a{
+        margin-left: 40px;
+        padding: 20px;
+    }
+
+    .welkom{
+        margin: 40px;
+    }
+
+    .welkom .smartphone img{
+        width: 200px;
+    }
+
+    .oefeningDemo, .oefeningDashboardDemo {
+        display: none;
+    }
+
+    section.leerEfficient, section.dashboardInfo{
+        justify-content: flex-start;
+    }
+
+    section.overDigiWijs{
+        flex-direction: column;
+    }
+    
+    section.overDigiWijs .inhoud {
+        flex-direction: row;
+    }
+
+    section.overDigiWijs .inhoud .icons{
+        align-items: center;
+        display: grid;
+    }
+
+    section.overDigiWijs .inhoud .info{
+        display: grid;
+    }
+
+    section.overDigiWijs .inhoud .info .kaartje{
+        width: auto;
+    }
+
+    section.jijBeslist .inhoud{
+        flex-direction: row;
+    }
+
+    section.jijBeslist .inhoud .icons{
+        align-items: center;
+        justify-content: space-between;
+        display: grid;
+    }
+
+    section.jijBeslist .inhoud .info{
+        display: grid;
+    }
+
+    section.jijBeslist .inhoud .info .kaartje{
+        width: auto;
+    }
+
+    section.sectionPakketten .inhoud {
+        display: grid;
+        grid-template-columns: 70% 30%;
+    }
+
+    section.sectionPakketten .pakketten {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    section.sectionPakketten .pakketten .pakket-blauw, section.sectionPakketten .pakketten .pakket-oranje{
+        width: auto;
+    }
+
+    section.sectionPakketten .knoppen{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px){
+    #mobileNav{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    #mobileNav .links, #mobileNav .buttons{
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .welkom{
+        align-items: center;
+        flex-direction: column-reverse;
+    }
+
+    .welkom .smartphone{
+        text-align: center;
+        width: 100%;
+    }
+
+    section.welkom{
+        margin-top: 0;
+        padding-top: 0px;
+    }
+
+    section.welkom .intro{
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    section.welkom .intro, section.welkom .intro .introzin{
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .leerEfficient{
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .oefeningDemo, .oefeningDashboardDemo {
+        display: none;
+    }
+
+    section.sectionPakketten .knoppen {
+        display: none;
+    }
+
+    section.sectionPakketten .pakketten .pakket-blauw, section.sectionPakketten .pakketten .pakket-oranje{
+        width: 100%;
+    }
+
+
+    footer{
+        margin-left: 25px;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    footer .links{
+        flex-direction: column;
+    }
 }
