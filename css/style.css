@@ -85,7 +85,19 @@ nav a.active:hover{
     border: 3px solid #1E71B8;
 }
 
+.buttons #inloggen-mobile{
+    color: #1E71B8;
+    background-color: transparent;
+    border: 3px solid #1E71B8;
+}
+
 .buttons #inloggen:hover{
+    color: #ffffff;
+    background-color: #1E71B8;
+    border: 3px solid #1E71B8;
+}
+
+.buttons #inloggen-mobile:hover{
     color: #ffffff;
     background-color: #1E71B8;
     border: 3px solid #1E71B8;
@@ -145,7 +157,7 @@ section.welkom .intro a.button:hover{
     background-color: #1E71B8;
 }
 
-section.leerEfficient{
+section#leerEfficient{
     background-color: #003662;
     padding: 40px;
     display: flex;
@@ -153,34 +165,34 @@ section.leerEfficient{
     align-items: center;
 }
 
-section.leerEfficient h2{
+section#leerEfficient h2{
     color:#F39200;
     font-size: 35px;
 }
 
-section.leerEfficient .info{
+section#leerEfficient .info{
     gap: 20px;
     display: flex;
     flex-direction: column;
 }
 
-section.leerEfficient .info .item{
+section#leerEfficient .info .item{
     display: flex;
     flex-direction: row;
     align-items: center;
 }
 
-section.leerEfficient .info .item .text{
+section#leerEfficient .info .item .text{
     color: white;
     padding: 10px;
     font-size: 20px;
 }
 
-section.leerEfficient .oefeningDemo img{
+section#leerEfficient .oefeningDemo img{
     width: 450px;
 }
 
-section.dashboardInfo{
+section#dashboardInfo{
     background-color: #003662;
     padding: 40px;
     display: flex;
@@ -188,32 +200,32 @@ section.dashboardInfo{
     align-items: center;
 }
 
-section.dashboardInfo .oefeningDashboardDemo{
+section#dashboardInfo .oefeningDashboardDemo{
     background-color: #003662;
 }
 
-section.dasboardInfo .oefeningDemo img{
+section#dashboardInfo .oefeningDemo img{
     width: 450px;
 }
 
-section.dashboardInfo .info h2{
+section#dashboardInfo .info h2{
     color:#F39200;
     font-size: 35px;
 }
 
-section.dashboardInfo .info{
+section#dashboardInfo .info{
     gap: 20px;
     display: flex;
     flex-direction: column;
 }
 
-section.dashboardInfo .info .item{
+section#dashboardInfo .info .item{
     display: flex;
     flex-direction: row;
     align-items: center;
 }
 
-section.dashboardInfo .info .item .text{
+section#dashboardInfo .info .item .text{
     color: white;
     padding: 10px;
     font-size: 20px;
@@ -346,37 +358,42 @@ section.sectionPakketten .pakketten{
     height: max-content;
 }
 
-section.sectionPakketten .pakketten .pakket{
+.pakket-blauw{
     width: 25%;
     padding: 25px;
     margin: 25px;
     color: #003662;
     border-radius: 20px;
-}
-
-#blauw{
     background-color: rgba(184, 222, 255, 1);
-    color: #003662;
 }
 
-#blauw h2{
+.pakket-blauw h2{
+    text-align: left;
+    font-size: 2em;
     color: #1E71B8;
 }
 
-#oranje{
+.pakket-blauw p{
+    text-align: left;
+    font-size: 1.2em;
+}
+
+.pakket-oranje{
+    width: 25%;
+    padding: 25px;
+    margin: 25px;
+    color: #003662;
+    border-radius: 20px;
     background-color: #FFE7C2;
 }
 
-#oranje h2{
+.pakket-oranje h2{
+    text-align: left;
+    font-size: 2em;
     color: #F39200;
 }
 
-section.sectionPakketten .pakketten .pakket h2{
-    text-align: left;
-    font-size: 2em;
-}
-
-section.sectionPakketten .pakketten .pakket p{
+.pakket-oranje p{
     text-align: left;
     font-size: 1.2em;
 }
@@ -564,12 +581,10 @@ footer p{
     section.overDigiWijs .inhoud .icons{
         align-items: center;
         display: grid;
-        grid-template-rows: 3;
     }
 
     section.overDigiWijs .inhoud .info{
         display: grid;
-        grid-template-rows: 3;
     }
 
     section.overDigiWijs .inhoud .info .kaartje{
@@ -584,12 +599,10 @@ footer p{
         align-items: center;
         justify-content: space-between;
         display: grid;
-        grid-template-rows: 3;
     }
 
     section.jijBeslist .inhoud .info{
         display: grid;
-        grid-template-rows: 3;
     }
 
     section.jijBeslist .inhoud .info .kaartje{
@@ -607,7 +620,7 @@ footer p{
         justify-content: space-around;
     }
 
-    section.sectionPakketten .pakketten .pakket {
+    section.sectionPakketten .pakketten .pakket-blauw, section.sectionPakketten .pakketten .pakket-oranje{
         width: auto;
     }
 
@@ -666,7 +679,7 @@ footer p{
         display: none;
     }
 
-    section.sectionPakketten .pakketten .pakket {
+    section.sectionPakketten .pakketten .pakket-blauw, section.sectionPakketten .pakketten .pakket-oranje{
         width: 100%;
     }
 
